@@ -1,0 +1,61 @@
+n_qubits,seed,config,approx_ratio,configuration
+4,1,A,0.916748046875,A: Ideal
+4,1,B,0.88525390625,B: Noisy (no mitigation)
+4,1,C,0.8944091796874998,C: Noisy + ZNE
+4,1,D,0.9069044122770954,D: Noisy + Readout Mitigation
+4,2,A,0.7501220703125,A: Ideal
+4,2,B,0.750732421875,B: Noisy (no mitigation)
+4,2,C,0.7504069010416663,C: Noisy + ZNE
+4,2,D,0.7510639589238804,D: Noisy + Readout Mitigation
+4,3,A,0.92529296875,A: Ideal
+4,3,B,0.9007568359375,B: Noisy (no mitigation)
+4,3,C,0.9105631510416667,C: Noisy + ZNE
+4,3,D,0.9139055823301513,D: Noisy + Readout Mitigation
+4,4,A,0.9228515625,A: Ideal
+4,4,B,0.8951416015625,B: Noisy (no mitigation)
+4,4,C,0.9071858723958331,C: Noisy + ZNE
+4,4,D,0.907380737818005,D: Noisy + Readout Mitigation
+4,5,A,0.9249267578125,A: Ideal
+4,5,B,0.901123046875,B: Noisy (no mitigation)
+4,5,C,0.9085286458333329,C: Noisy + ZNE
+4,5,D,0.9139229712751854,D: Noisy + Readout Mitigation
+6,1,A,0.8424944196428571,A: Ideal
+6,1,B,0.81201171875,B: Noisy (no mitigation)
+6,1,C,0.8255440848214283,C: Noisy + ZNE
+6,1,D,0.8267306976108516,D: Noisy + Readout Mitigation
+6,2,A,0.8507952008928571,A: Ideal
+6,2,B,0.8196149553571429,B: Noisy (no mitigation)
+6,2,C,0.8319382440476186,C: Noisy + ZNE
+6,2,D,0.8336750501580985,D: Noisy + Readout Mitigation
+6,3,A,0.8486328125,A: Ideal
+6,3,B,0.81787109375,B: Noisy (no mitigation)
+6,3,C,0.8322637648809521,C: Noisy + ZNE
+6,3,D,0.8326119411149605,D: Noisy + Readout Mitigation
+6,4,A,0.8507254464285714,A: Ideal
+6,4,B,0.8177315848214286,B: Noisy (no mitigation)
+6,4,C,0.831821986607143,C: Noisy + ZNE
+6,4,D,0.8323949416339612,D: Noisy + Readout Mitigation
+6,5,A,0.8479352678571429,A: Ideal
+6,5,B,0.8203125,B: Noisy (no mitigation)
+6,5,C,0.8334030877976187,C: Noisy + ZNE
+6,5,D,0.8360037766085375,D: Noisy + Readout Mitigation
+8,1,A,0.798583984375,A: Ideal
+8,1,B,0.77099609375,B: Noisy (no mitigation)
+8,1,C,0.7862955729166662,C: Noisy + ZNE
+8,1,D,0.7839312183705391,D: Noisy + Readout Mitigation
+8,2,A,0.797216796875,A: Ideal
+8,2,B,0.76953125,B: Noisy (no mitigation)
+8,2,C,0.7837402343749998,C: Noisy + ZNE
+8,2,D,0.7786218695013679,D: Noisy + Readout Mitigation
+8,3,A,0.80029296875,A: Ideal
+8,3,B,0.772314453125,B: Noisy (no mitigation)
+8,3,C,0.7851562499999997,C: Noisy + ZNE
+8,3,D,0.7851713089004482,D: Noisy + Readout Mitigation
+8,4,A,0.795556640625,A: Ideal
+8,4,B,0.76767578125,B: Noisy (no mitigation)
+8,4,C,0.7819986979166665,C: Noisy + ZNE
+8,4,D,0.779903546626792,D: Noisy + Readout Mitigation
+8,5,A,0.8041015625,A: Ideal
+8,5,B,0.775732421875,B: Noisy (no mitigation)
+8,5,C,0.7881022135416665,C: Noisy + ZNE
+8,5,D,0.7888451290365257,D: Noisy + Readout Mitigation
